@@ -1,0 +1,28 @@
+{
+  "name": "@extreme-go-horse/ai-bridge",
+  "version": "1.0.0",
+  "description": "Universal MCP bridge between AI CLI tools",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": { "ai-bridge": "dist/index.js" },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "js-yaml": "^4.1.0",
+    "zod": "^3.22.0"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^20.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.2.0"
+  },
+  "engines": { "node": ">=18.0.0" }
+}
